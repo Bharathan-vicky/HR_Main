@@ -25,7 +25,7 @@ import { useTheme } from "../context/ThemeContext.jsx";
 import { MdSpaceDashboard } from "react-icons/md";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
-import logo from "../assets/login_logo.png";
+import logo from "../assets/focus_logo.png";
 import userImg from "../assets/client.jpg";
 import "/src/App.css";
 
@@ -134,7 +134,7 @@ const SideBar = () => {
         </div>
 
         <div className="logo-container mt-3">
-          <img src={logo} alt="Logo" className="logo" />
+          <img src={logo} alt="Focus Engineering Logo" className="logo" style={{ maxHeight: '70px', width: 'auto', objectFit: 'contain' }} />
         </div>
 
         <div className="user-info">

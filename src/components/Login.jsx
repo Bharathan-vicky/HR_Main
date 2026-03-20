@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 import './Auth.css';
-import loginLogo from '../assets/login_logo.png';
+import loginLogo from '../assets/focus_logo.png';
 import {
   BiUser,
   BiBuilding,
@@ -98,8 +98,8 @@ const Login = () => {
                 alt="Focus Engineering"
                 className="img-fluid"
                 style={{
-                  maxHeight: '100px',
-                  filter: 'drop-shadow(0 8px 16px rgba(0,0,0,0.1))'
+                  maxHeight: '160px',
+                  filter: 'drop-shadow(0 8px 20px rgba(0,0,0,0.15))'
                 }}
               />
             </div>

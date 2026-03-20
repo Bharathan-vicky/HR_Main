@@ -6,7 +6,7 @@ import Login from "./components/Login";
 import { useAuth } from "./context/AuthContext.jsx";
 import "/src/App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
-import loginLogo from "./assets/login_logo.png";
+import loginLogo from "./assets/focus_logo.png";
 
 // Shared/Common Components
 import Event2 from "./components/Events2";
@@ -103,7 +103,7 @@ function MainContentWrapper() {
       {!isFullScreenPage && (
         <div className="global-header shadow-sm">
           <div className="header-left">
-            <img src={loginLogo} alt="Focus Engineering" className="header-brand-logo" />
+            <img src={loginLogo} alt="Focus Engineering" className="header-brand-logo" style={{ maxHeight: '44px', width: 'auto', objectFit: 'contain' }} />
           </div>
           <div className="header-right">
             {/* Global Theme Toggle Switch moved here */}

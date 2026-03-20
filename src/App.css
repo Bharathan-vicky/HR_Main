@@ -139,21 +139,18 @@ body {
 
 .logo {
   width: 100%;
-  max-width: 180px;
+  max-width: 160px;
   height: auto;
+  max-height: 80px;
   object-fit: contain;
   transition: filter 0.3s ease;
+  /* New logo is full-color, no filter needed in any theme */
+  filter: none !important;
 }
 
-/* Invert Logo for Light Mode (assuming original logo is white/light) 
-   OR if original is dark, we might need different logic.
-   Let's assume standard behavior: Logo.png is likely the colored/dark one?
-   Actually, looking at previous sidebar CSS (--bg-sidebar: #1e1b4b), the old logo worked on Dark.
-   So the logo is likely Light/White. 
-   So on new Light Sidebar (#ffffff), we need to Turn it Dark.
-*/
-[data-theme='light'] .logo {
-  filter: none;
+[data-theme='light'] .logo,
+[data-theme='dark'] .logo {
+  filter: none !important;
 }
 
 .theme-toggle-container {
